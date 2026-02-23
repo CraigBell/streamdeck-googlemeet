@@ -1,8 +1,9 @@
 class ParticipantsEventHandler extends SidepanelEventHandler {
 
   handleStreamDeckEvent = (message) => {
-    if (message.event === "toggleParticipants") {
-      this._toggleSidepanel(1)
+    const eventName = message && message.event;
+    if (["toggleParticipants", "toggleparticipants", "toggleParticipant", "togglePeople", "toggleAttendees"].includes(eventName)) {
+      this._toggleSidepanel(1);
     }
   }
 

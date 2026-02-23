@@ -1,9 +1,9 @@
 {
-  "name": "Stream Deck Google Meet Actions",
-  "version": "0.0.1",
-  "description": "Connects to our accompanying Elgato Stream Deck plugin to create physical controls for your Google Meet calls.",
-  "author": "Chris Regado",
-  "homepage_url": "https://github.com/ChrisRegado/streamdeck-googlemeet",
+  "name": "Meet Call MQTT Bridge",
+  "version": "0.1.10",
+  "description": "Connects to a local Stream Deck/OpenDeck plugin to control Google Meet and publish call state to MQTT.",
+  "author": "Craig Bell",
+  "homepage_url": "https://github.com/CraigBell/meet-call-mqtt-bridge",
   "manifest_version": 3,
   "permissions": [],
   "host_permissions": [
@@ -28,6 +28,7 @@
         "event_handlers/captions_event_handler.js",
         "event_handlers/emoji_react_event_handler.js",
         "event_handlers/zen_mode_event_handler.js",
+        "event_handlers/meeting_state_event_handler.js",
         "stream_deck_connection_manager.js",
         "errors.js",
         "main.js"
